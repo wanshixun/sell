@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>出农制 · 后台管理</title>
+    <link rel="stylesheet" href="/admin.css" />
+</head>
+<body>
+<div class="top-bar">
+    <div class="container">
+        <div><i class="fas fa-leaf"></i> 出农制 · 管理后台</div>
+        <div class="top-links">
+            <a href="/">返回商城</a>
+            <a href="/admin.html" class="active">后台首页</a>
+        </div>
+    </div>
+</div>
+<main class="container">
+    <section class="auth-card" id="authCard">
+        <h2>管理员登录</h2>
+        <form id="adminLoginForm" onsubmit="handleAdminLogin(event)">
+            <input name="username" placeholder="管理员账号" required />
+            <input name="password" type="password" placeholder="密码" required />
+            <button type="submit">登录</button>
+        </form>
+    </section>
+
+    <section class="admin-panel" id="adminPanel" style="display:none;">
+        <div class="panel-header">
+            <h2>后台管理中心</h2>
+            <button onclick="logoutAdmin()">退出登录</button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card"><h3 id="orderCount">0</h3><p>订单数</p></div>
+            <div class="stat-card"><h3 id="earnings">¥0</h3><p>营收</p></div>
+            <div class="stat-card"><h3 id="userCount">0</h3><p>用户数</p></div>
+            <div class="stat-card"><h3 id="productCount">0</h3><p>商品数</p></div>
+        </div>
+
+        <div class="form-card">
+            <h3>新增/编辑分类</h3>
+            <input id="categoryId" type="hidden" />
+            <input id="categoryName" placeholder="分类名称" />
+            <input id="categoryIcon" placeholder="图标（如 🥬）" />
+            <input id="categoryDesc" placeholder="分类描述" />
+            <button onclick="saveCategory()">保存分类</button>
+        </div>
+        <h3>分类列表</h3>
+        <table class="admin-table">
+            <thead><tr><th>ID</th><th>名称</th><th>图标</th><th>描述</th><th>操作</th></tr></thead>
+            <tbody id="categoryTableBody"></tbody>
+        </table>
+
+        <div class="form-card">
+            <h3>新增/编辑商品</h3>
+            <input id="productId" type="hidden" />
+            <input id="productName" placeholder="商品名称" />
+            <input id="productPrice" placeholder="价格" type="number" />
+            <input id="productCategory" placeholder="分类" />
+            <input id="productTag" placeholder="标签" />
+            <input id="productStock" placeholder="库存" type="number" />
+            <input id="productEmoji" placeholder="emoji" />
+            <textarea id="productDesc" placeholder="描述"></textarea>
+            <button onclick="saveProduct()">保存商品</button>
+        </div>
+        <h3>商品列表</h3>
+        <table class="admin-table">
+            <thead><tr><th>ID</th><th>名称</th><th>分类</th><th>价格</th><th>库存</th><th>操作</th></tr></thead>
+            <tbody id="productTableBody"></tbody>
+        </table>
+
+        <h3>订单列表</h3>
+        <table class="admin-table">
+            <thead><tr><th>订单号</th><th>用户</th><th>金额</th><th>状态</th><th>操作</th></tr></thead>
+            <tbody id="orderTableBody"></tbody>
+        </table>
+
+        <h3>用户列表</h3>
+        <table class="admin-table">
+            <thead><tr><th>ID</th><th>用户名</th><th>角色</th><th>操作</th></tr></thead>
+            <tbody id="userTableBody"></tbody>
+        </table>
+    </section>
+</main>
+<div id="toast" class="toast"></div>
+<script src="/src/api/index.js"></script>
+<script src="/src/views/admin.js"></script>
+</body>
+</html>

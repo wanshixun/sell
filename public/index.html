@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>卖家商城</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">卖家商城</div>
+    <nav>
+      <a href="/">首页</a>
+      <a href="/products">商品</a>
+      <a href="/cart">购物车</a>
+      <a href="/checkout">结算</a>
+      <a href="/admin">管理</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>欢迎来到类淘宝商城</h1>
+      <p>这里提供商品展示、购物车、订单结算和后台管理的一体化体验。</p>
+      <div class="hero-actions">
+        <a class="button" href="/products">立即选购</a>
+        <a class="button secondary" href="/admin">后台管理</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="toolbar">
+        <h2>热销商品</h2>
+        <input id="search-input" type="text" placeholder="搜索商品名称或分类" />
+      </div>
+      <div id="product-list" class="product-grid"></div>
+    </section>
+  </main>
+
+  <script src="/main.js"></script>
+</body>
+</html>

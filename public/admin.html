@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>后台管理 - 卖家商城</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">卖家商城</div>
+    <nav>
+      <a href="/">首页</a>
+      <a href="/products">商品</a>
+      <a href="/cart">购物车</a>
+      <a href="/checkout">结算</a>
+      <a href="/admin">管理</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>后台管理</h1>
+    <div id="admin-login" class="form-card">
+      <h2>管理员登录</h2>
+      <label>用户名<input id="login-username" /></label>
+      <label>密码<input id="login-password" type="password" /></label>
+      <button id="login-button" class="button" type="button">登录</button>
+      <div id="login-message" class="message"></div>
+    </div>
+    <div id="admin-panel" style="display: none;">
+      <div class="admin-grid">
+        <form id="add-product-form" class="form-card">
+          <h2>新增商品</h2>
+          <label>名称<input name="name" required /></label>
+          <label>价格<input type="number" name="price" required /></label>
+          <label>分类<input name="category" /></label>
+          <label>图片<input name="image" /></label>
+          <label>描述<textarea name="description"></textarea></label>
+          <button type="submit" class="button">保存商品</button>
+        </form>
+        <div id="order-list" class="order-list"></div>
+      </div>
+      <div id="admin-message" class="message"></div>
+    </div>
+  </main>
+
+  <script src="/main.js"></script>
+</body>
+</html>

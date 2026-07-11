@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "旗舰手机",
+    "price": 3999,
+    "image": "https://picsum.photos/seed/phone/400/260",
+    "description": "高续航、超清拍照，适合日常和轻办公。",
+    "category": "数码"
+  },
+  {
+    "id": 2,
+    "name": "智能手表",
+    "price": 1299,
+    "image": "https://picsum.photos/seed/watch/400/260",
+    "description": "支持心率检测和运动追踪。",
+    "category": "智能穿戴"
+  },
+  {
+    "id": 3,
+    "name": "轻薄笔记本",
+    "price": 5699,
+    "image": "https://picsum.photos/seed/laptop/400/260",
+    "description": "高性能轻薄本，适合学生和创作者。",
+    "category": "电脑"
+  },
+  {
+    "id": 4,
+    "name": "机械键盘",
+    "price": 699,
+    "image": "https://picsum.photos/seed/keyboard/400/260",
+    "description": "静音红轴，打字顺滑。",
+    "category": "办公"
+  }
+]

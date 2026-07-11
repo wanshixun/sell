@@ -1,0 +1,16 @@
+body { font-family: 'Segoe UI', 'PingFang SC', sans-serif; margin:0; background:#f5f8f5; color:#233124; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+.top-bar { background:#2d5a3e; color:#fff; padding: 12px 0; }
+.top-bar .container { display:flex; justify-content:space-between; align-items:center; }
+.top-bar a { color:#dcefdc; text-decoration:none; margin-left:16px; }
+.top-bar a.active { color:#fff; font-weight:700; }
+.auth-card, .admin-panel { background:#fff; border-radius:16px; padding:24px; box-shadow:0 8px 24px rgba(0,0,0,.08); margin-top:20px; }
+form input, form button, .form-card input, .form-card textarea, .form-card button { width:100%; padding:10px 12px; margin-top:10px; border-radius:8px; border:1px solid #dfe8df; }
+form button, .form-card button { background:#4a7c59; color:#fff; border:none; cursor:pointer; }
+.stats-grid { display:grid; gap:12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin:16px 0; }
+.stat-card { background:#f7fbf6; padding:16px; border-radius:12px; border:1px solid #e4efe4; }
+.admin-table { width:100%; border-collapse:collapse; margin-top:10px; }
+.admin-table th, .admin-table td { border:1px solid #e5ebe5; padding:8px; text-align:left; }
+.admin-table th { background:#eef7ee; }
+.toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#1f3325; color:#fff; padding:10px 18px; border-radius:999px; opacity:0; pointer-events:none; transition: opacity .3s; }
+.toast.show { opacity:1; }

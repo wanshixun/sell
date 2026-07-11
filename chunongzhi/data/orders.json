@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1783758185915,
+    "orderNo": "CNZ1783758185915",
+    "user": "tester",
+    "amount": 99.99,
+    "status": "paid",
+    "goods": [
+      {
+        "name": "????",
+        "id": 1,
+        "qty": 1
+      }
+    ],
+    "createTime": "2026-07-11T08:23:05.915Z"
+  }
+]

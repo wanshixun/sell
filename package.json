@@ -1,0 +1,13 @@
+{
+  "name": "sell-demo",
+  "version": "1.0.0",
+  "description": "A simple Taobao-like e-commerce demo with Node and static frontend pages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
